@@ -23,7 +23,7 @@
 
 <div align="center">
 
-[![r3dri.github.io](assets/website-banner.png)](https://r3dri.github.io)
+[![r3dri.github.io](assets/banner.png)](https://r3dri.github.io)
 
 </div>
 
