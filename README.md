@@ -11,7 +11,7 @@
 ## Featured work
 
 - **[Dota-Match-Stats-Parser](https://github.com/r3dri/Dota-Match-Stats-Parser)** — turns VSCL match pages into clean CSV
-- **[Team-Logo-Downloader](https://github.com/r3dri/Team-Logo-Downloader)** — saves team logos from VSCL.RU as PNG
+- **[VSCL-Team-Parser](https://github.com/r3dri/VSCL-Team-Parser)** — saves team logos from VSCL.RU as PNG
 - **[bg-remover](https://github.com/r3dri/bg-remover)** — erases image backgrounds with AI, right in your browser
 - **[Code-cleaner](https://github.com/r3dri/Code-cleaner)** — strips AI comments and debug noise from source code
 
