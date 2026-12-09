@@ -2,7 +2,6 @@
 
 # r3dri
 
----
 
 [![My Skills](https://skillicons.dev/icons?i=py,cpp,cs,html,css,js)](https://skillicons.dev)
 
